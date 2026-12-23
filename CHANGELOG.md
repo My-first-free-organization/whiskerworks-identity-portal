@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.2.0
-- identity improvements batch 1
+## 0.3.0
+- identity improvements batch 2
