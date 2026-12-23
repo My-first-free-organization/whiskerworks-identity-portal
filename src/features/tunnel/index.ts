@@ -9,7 +9,7 @@ export interface TunnelRequest {
 
 export class TunnelService {
   private readonly log = new Logger('tunnel');
-  private readonly maxRetries = 4;
+  private readonly maxRetries = 6;
 
   async handle(req: TunnelRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
