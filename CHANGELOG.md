@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- identity improvements batch 3
+## Sprint 5045 (2026-12-23 09:17)
+- tunnel: cart service hardening
+- Retry policy aligned with platform defaults
